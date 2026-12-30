@@ -1,0 +1,26 @@
+{
+  "name": "betself",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "BetSelf — 2027 Viral Bingo Card & Daily Voice Reset",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@ionic/react": "^8.4.2",
+    "html-to-image": "^1.11.11",
+    "ionicons": "^7.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}

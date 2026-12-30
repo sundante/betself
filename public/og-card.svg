@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAF7F2"/>
+  <rect x="64" y="54" width="1072" height="522" rx="36" fill="#FFFFFF" stroke="#18181B" stroke-opacity="0.08" stroke-width="2"/>
+  <rect x="120" y="122" width="188" height="44" rx="22" fill="#FF5A36" fill-opacity="0.12"/>
+  <text x="214" y="151" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#FF5A36">BETSELF 2027</text>
+  <text x="120" y="264" font-family="Georgia, serif" font-size="78" fill="#18181B">Bet on yourself.</text>
+  <text x="120" y="346" font-family="Georgia, serif" font-size="78" font-style="italic" fill="#FF5A36">Become your better self.</text>
+  <text x="120" y="424" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="28" fill="#71717A">2027 Viral Bingo Card • Resolution Reality Check • 30s Voice Reset</text>
+  <rect x="120" y="468" width="290" height="60" rx="30" fill="#18181B"/>
+  <text x="265" y="506" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="600" fill="#FAF7F2">betself.app</text>
+  <g transform="translate(810, 128)">
+    <rect x="0" y="0" width="84" height="84" rx="18" fill="#FAF7F2" stroke="#18181B" stroke-opacity="0.1" stroke-width="2"/>
+    <rect x="98" y="0" width="84" height="84" rx="18" fill="#FF5A36"/>
+    <rect x="196" y="0" width="84" height="84" rx="18" fill="#FAF7F2" stroke="#18181B" stroke-opacity="0.1" stroke-width="2"/>
+    <rect x="0" y="98" width="84" height="84" rx="18" fill="#F5C451"/>
+    <rect x="98" y="98" width="84" height="84" rx="18" fill="#2D8A68"/>
+    <rect x="196" y="98" width="84" height="84" rx="18" fill="#FAF7F2" stroke="#18181B" stroke-opacity="0.1" stroke-width="2"/>
+    <rect x="0" y="196" width="84" height="84" rx="18" fill="#FAF7F2" stroke="#18181B" stroke-opacity="0.1" stroke-width="2"/>
+    <rect x="98" y="196" width="84" height="84" rx="18" fill="#FAF7F2" stroke="#18181B" stroke-opacity="0.1" stroke-width="2"/>
+    <rect x="196" y="196" width="84" height="84" rx="18" fill="#18181B"/>
+  </g>
+</svg>

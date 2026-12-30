@@ -1,0 +1,407 @@
+/* Global Layout, Native iOS Mobile Frame, and Apple HIG Editorial Polish */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #e8e2d8;
+  color: var(--bs-ink);
+  font-family: var(--bs-font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Full-bleed on phones; authentic iPhone 15 Pro studio preview on desktop (> 480px) */
+.bs-app-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 100dvh;
+  background: var(--bs-bg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bs-desktop-statusbar {
+  display: none;
+}
+
+@media (min-width: 481px) {
+  body {
+    background:
+      radial-gradient(circle at 18% 18%, rgba(255, 90, 54, 0.1), transparent 44%),
+      radial-gradient(circle at 82% 82%, rgba(45, 138, 104, 0.09), transparent 46%),
+      #e5dfd4;
+  }
+
+  .bs-app-frame {
+    width: 393px;
+    max-width: 100vw;
+    height: min(852px, calc(100dvh - 32px));
+    min-height: 660px;
+    border-radius: 48px;
+    border: 8px solid #1c1c1e;
+    box-shadow:
+      0 36px 90px rgba(24, 24, 27, 0.24),
+      0 10px 26px rgba(24, 24, 27, 0.12),
+      0 0 0 1px rgba(255, 255, 255, 0.18) inset;
+  }
+
+  /* Subtle native iOS status bar & Dynamic Island on desktop preview */
+  .bs-desktop-statusbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+    padding: 0 24px;
+    background: rgba(250, 247, 242, 0.94);
+    flex-shrink: 0;
+    z-index: 20;
+    user-select: none;
+    position: relative;
+  }
+
+  .bs-desktop-time {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #18181b;
+  }
+
+  .bs-desktop-island {
+    position: absolute;
+    left: 50%;
+    top: 9px;
+    transform: translateX(-50%);
+    width: 96px;
+    height: 24px;
+    border-radius: 999px;
+    background: #141416;
+  }
+
+  .bs-desktop-icons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #18181b;
+  }
+
+  .bs-battery-icon {
+    width: 21px;
+    height: 10px;
+    border: 1.5px solid #18181b;
+    border-radius: 3px;
+    padding: 1.5px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .bs-battery-fill {
+    width: 100%;
+    height: 100%;
+    background: #18181b;
+    border-radius: 1px;
+  }
+}
+
+.bs-app-viewport {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+}
+
+.bs-app-viewport ion-app {
+  position: absolute;
+  inset: 0;
+  contain: layout size style;
+}
+
+/* CRITICAL FIX: Force Ionic modals, sheets & overlays to stay strictly inside mobile frame */
+ion-modal {
+  --width: 100%;
+  --max-width: 100%;
+  --height: 100%;
+  --max-height: 100%;
+}
+
+ion-modal.bs-sheet-modal {
+  --width: 100%;
+  --max-width: 100%;
+  --border-radius: 26px 26px 0 0;
+  --background: #f4efe6;
+  --box-shadow: 0 -12px 40px rgba(24, 24, 27, 0.16);
+}
+
+ion-modal.bs-sheet-modal::part(content) {
+  width: 100% !important;
+  max-width: 100% !important;
+  border-radius: 26px 26px 0 0;
+}
+
+ion-modal.bs-sheet-modal::part(handle) {
+  background: rgba(24, 24, 27, 0.22);
+  width: 38px;
+  height: 5px;
+  border-radius: 999px;
+  top: 8px;
+}
+
+ion-action-sheet {
+  --max-width: 100%;
+}
+
+ion-toast {
+  --border-radius: 14px;
+  --max-width: 360px;
+}
+
+/* Editorial Serif Utility */
+.bs-serif {
+  font-family: var(--bs-font-serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* Native iOS Translucent Header */
+ion-header.bs-header ion-toolbar {
+  --background: rgba(250, 247, 242, 0.88);
+  --border-color: rgba(24, 24, 27, 0.07);
+  --min-height: 46px;
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+
+/* Native iOS Circular Icon Button (e.g. sheet close X) */
+.bs-ios-circle-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(24, 24, 27, 0.08);
+  color: #3f3f46;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  margin-right: 4px;
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.bs-ios-circle-btn:active {
+  background: rgba(24, 24, 27, 0.16);
+  transform: scale(0.92);
+}
+
+/* Native iOS Bottom Tab Bar */
+ion-tab-bar.bs-tab-bar {
+  --background: rgba(250, 247, 242, 0.94);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-top: 0.5px solid rgba(24, 24, 27, 0.1);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  height: calc(54px + env(safe-area-inset-bottom, 0px));
+}
+
+ion-tab-bar.bs-tab-bar ion-tab-button {
+  --color: #8e8e93;
+  --color-selected: #ff5a36;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* Native iOS Inset Grouped Section Labels & Cards */
+.bs-section-label {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #71717a;
+  margin: 0 0 6px 4px;
+}
+
+.bs-card {
+  background: var(--bs-surface);
+  border: 0.5px solid rgba(24, 24, 27, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 1px 3px rgba(24, 24, 27, 0.04);
+  padding: 14px 16px;
+}
+
+/* Pill Badges */
+.bs-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.bs-pill-sage {
+  background: var(--bs-sage-soft);
+  color: var(--bs-sage);
+}
+
+.bs-pill-coral {
+  background: var(--bs-coral-soft);
+  color: var(--bs-coral);
+}
+
+.bs-pill-ink {
+  background: rgba(24, 24, 27, 0.06);
+  color: var(--bs-ink);
+}
+
+/* Native iOS Buttons */
+ion-button.bs-btn-primary {
+  --background: #ff5a36;
+  --background-activated: #e04f2f;
+  --color: #ffffff;
+  --border-radius: 15px;
+  --box-shadow: 0 6px 18px rgba(255, 90, 54, 0.26);
+  font-size: 15.5px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  min-height: 50px;
+  margin: 0;
+}
+
+ion-button.bs-btn-secondary {
+  --background: #ffffff;
+  --background-activated: #f4efe6;
+  --color: #18181b;
+  --border-radius: 15px;
+  --border-color: rgba(24, 24, 27, 0.1);
+  --border-style: solid;
+  --border-width: 1px;
+  --box-shadow: 0 1px 3px rgba(24, 24, 27, 0.05);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  min-height: 46px;
+  margin: 0;
+}
+
+ion-button.bs-btn-ink {
+  --background: #18181b;
+  --background-activated: #2f2f32;
+  --color: #faf7f2;
+  --border-radius: 15px;
+  --box-shadow: 0 6px 16px rgba(24, 24, 27, 0.16);
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 46px;
+  margin: 0;
+}
+
+/* Native iOS Segmented Control Polish */
+ion-segment {
+  --background: rgba(24, 24, 27, 0.07);
+  border-radius: 10px;
+  padding: 2px;
+}
+
+ion-segment-button {
+  --indicator-color: #ffffff;
+  --indicator-box-shadow: 0 2px 6px rgba(24, 24, 27, 0.1);
+  --border-radius: 8px;
+  --color: #52525b;
+  --color-checked: #18181b;
+  font-weight: 600;
+  font-size: 13px;
+  min-height: 32px;
+}
+
+/* Horizontal Scroll Row (Hidden Scrollbar) */
+.bs-hscroll {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 0 4px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bs-hscroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Sticky Frosted Footer inside Sheet Modals */
+.bs-sheet-footer {
+  background: rgba(244, 239, 230, 0.92);
+  backdrop-filter: saturate(180%) blur(18px);
+  -webkit-backdrop-filter: saturate(180%) blur(18px);
+  border-top: 0.5px solid rgba(24, 24, 27, 0.08);
+  padding: 12px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+}
+
+/* Stamp Pop Animation */
+@keyframes bs-stamp-pop {
+  0% {
+    transform: scale(1.55) rotate(-18deg);
+    opacity: 0;
+  }
+  65% {
+    transform: scale(0.92) rotate(-10deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(-12deg);
+    opacity: 1;
+  }
+}
+
+.bs-stamp-anim {
+  animation: bs-stamp-pop 0.34s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Pulse Waveform for Voice Mic */
+@keyframes bs-wave {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.bs-wave-bar {
+  width: 4px;
+  height: 24px;
+  border-radius: 999px;
+  background: #ffffff;
+  animation: bs-wave 0.9s ease-in-out infinite;
+}
+
+/* Off-screen 1080x1920 Poster Export Stage */
+.bs-export-stage {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  pointer-events: none;
+  z-index: -1;
+}

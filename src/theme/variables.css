@@ -1,0 +1,77 @@
+/* BetSelf — 2027 Warm Editorial iOS Design Tokens */
+
+:root {
+  /* Core Palette */
+  --bs-bg: #faf7f2;
+  --bs-surface: #ffffff;
+  --bs-surface-subtle: #f4efe6;
+  --bs-ink: #18181b;
+  --bs-ink-secondary: #71717a;
+  --bs-border: rgba(24, 24, 27, 0.08);
+  --bs-border-strong: rgba(24, 24, 27, 0.14);
+
+  /* Editorial Accents */
+  --bs-coral: #ff5a36;
+  --bs-coral-soft: rgba(255, 90, 54, 0.12);
+  --bs-sage: #2d8a68;
+  --bs-sage-soft: rgba(45, 138, 104, 0.12);
+  --bs-butter: #f5c451;
+  --bs-butter-soft: rgba(245, 196, 81, 0.2);
+
+  /* Typography */
+  --bs-font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display",
+    "Helvetica Neue", sans-serif;
+  --bs-font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+
+  /* Elevation */
+  --bs-shadow-sm: 0 2px 8px rgba(24, 24, 27, 0.04), 0 1px 2px rgba(24, 24, 27, 0.03);
+  --bs-shadow-md: 0 10px 28px rgba(24, 24, 27, 0.07), 0 2px 6px rgba(24, 24, 27, 0.04);
+  --bs-shadow-lg: 0 20px 50px rgba(24, 24, 27, 0.12);
+
+  /* Ionic Overrides (iOS HIG) */
+  --ion-font-family: var(--bs-font-sans);
+  --ion-background-color: #faf7f2;
+  --ion-background-color-rgb: 250, 247, 242;
+  --ion-text-color: #18181b;
+  --ion-text-color-rgb: 24, 24, 27;
+
+  --ion-color-primary: #ff5a36;
+  --ion-color-primary-rgb: 255, 90, 54;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #e04f2f;
+  --ion-color-primary-tint: #ff6b4a;
+
+  --ion-color-secondary: #18181b;
+  --ion-color-secondary-rgb: 24, 24, 27;
+  --ion-color-secondary-contrast: #faf7f2;
+  --ion-color-secondary-contrast-rgb: 250, 247, 242;
+  --ion-color-secondary-shade: #151518;
+  --ion-color-secondary-tint: #2f2f32;
+
+  --ion-color-success: #2d8a68;
+  --ion-color-success-rgb: 45, 138, 104;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #28795c;
+  --ion-color-success-tint: #429677;
+
+  --ion-color-warning: #f5c451;
+  --ion-color-warning-rgb: 245, 196, 81;
+  --ion-color-warning-contrast: #18181b;
+  --ion-color-warning-contrast-rgb: 24, 24, 27;
+  --ion-color-warning-shade: #d8ac47;
+  --ion-color-warning-tint: #f6ca62;
+
+  --ion-toolbar-background: rgba(250, 247, 242, 0.85);
+  --ion-toolbar-color: #18181b;
+  --ion-toolbar-border-color: rgba(24, 24, 27, 0.06);
+
+  --ion-tab-bar-background: rgba(250, 247, 242, 0.92);
+  --ion-tab-bar-border-color: rgba(24, 24, 27, 0.08);
+  --ion-tab-bar-color: #71717a;
+  --ion-tab-bar-color-selected: #ff5a36;
+
+  --ion-card-background: #ffffff;
+  --ion-item-background: transparent;
+}
